@@ -1,0 +1,6 @@
+{
+  "name": "Mango Catch",
+  "description": "A simple arcade browser game where you move a basket left and right to catch falling mangoes and avoid bombs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
